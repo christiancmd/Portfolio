@@ -48,12 +48,15 @@ src/
     │   ├── IconTech.astro
     │   ├── IconSocial.astro
     │   └── style/cloud.astro
-    ├── features/            # Bloques funcionales específicos
-    │   ├── ProjectCard.astro
-    │   ├── linkSoccials.astro
-    │   ├── FeatureCard.astro
-    │   ├── TechCard.astro
-    │   └── ProyectBento.astro
+    ├── features/            # Bloques funcionales específicos y mockups interactivos
+    │   ├── ProjectCard.astro      # Tarjeta individual para proyectos dinámicos
+    │   ├── linkSoccials.astro     # Enlaces a redes sociales con íconos
+    │   ├── FeatureCard.astro      # Tarjeta de características del portfolio
+    │   ├── TechCard.astro         # Tarjeta para mostrar tecnologías del stack
+    │   ├── ProyectBento.astro     # Grid tipo Bento para estructurar proyectos
+    │   ├── MockupCell.astro       # Mockup interactivo móvil para proyecto destacado (Grupo Arve)
+    │   ├── MockupPrincipal.astro  # Mockup interactivo de dashboard de escritorio (Grupo Sinergia)
+    │   └── box.astro              # Contenedor y layout para la sección "Soluciones Corporativas"
     └── sections/            # Secciones principales del Landing Page
         ├── Hero.astro       # Banner principal
         ├── About.astro      # Información personal / Sobre mí
